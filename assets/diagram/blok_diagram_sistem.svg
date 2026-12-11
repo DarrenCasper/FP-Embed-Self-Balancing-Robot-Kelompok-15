@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="470" viewBox="0 0 1180 470" font-family="Arial, Helvetica, sans-serif">
+<title>Blok diagram sistem kontrol robot self-balancing</title>
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker>
+<marker id="ag" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#2a7"/></marker>
+</defs>
+<rect width="1180" height="470" fill="#fff"/>
+<text x="590.0" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">Blok diagram sistem kontrol robot self-balancing</text>
+<rect x="20" y="135" width="130" height="70" rx="8" fill="#f4f4f4" stroke="#666" stroke-width="1.6"/>
+<text x="85.0" y="156.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Target sudut</text>
+<text x="85.0" y="174.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">(setpoint)</text>
+<text x="85.0" y="192.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">+ lean kemudi</text>
+<circle cx="205" cy="170" r="18" fill="#fff" stroke="#333" stroke-width="1.6"/><text x="205" y="175" text-anchor="middle" font-size="16">Σ</text>
+<text x="196" y="145" font-size="13">+</text><text x="212" y="206" font-size="13">−</text>
+<rect x="250" y="125" width="170" height="90" rx="8" fill="#eef3fb" stroke="#2b4c8c" stroke-width="1.6"/>
+<text x="335.0" y="156.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Kontroler PID</text>
+<text x="335.0" y="174.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">u = Kp·e + Ki·∫e + Kd·ω</text>
+<text x="335.0" y="192.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">pita toleransi ±D°</text>
+<rect x="450" y="125" width="200" height="90" rx="8" fill="#fff6e5" stroke="#b8791a" stroke-width="1.6"/>
+<text x="550.0" y="156.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Pemetaan daya motor</text>
+<text x="550.0" y="174.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">deadband PID · PWM min–max</text>
+<text x="550.0" y="192.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">kurva · soft-start · catch boost</text>
+<rect x="680" y="125" width="160" height="90" rx="8" fill="#eaf7ee" stroke="#2a7a45" stroke-width="1.6"/>
+<text x="760.0" y="165.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Driver DRV8833</text>
+<text x="760.0" y="183.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">slow-decay, PWM 20 kHz</text>
+<rect x="870" y="125" width="150" height="90" rx="8" fill="#eaf7ee" stroke="#2a7a45" stroke-width="1.6"/>
+<text x="945.0" y="165.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Motor DC TT + roda</text>
+<text x="945.0" y="183.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">(2 buah, tanpa encoder)</text>
+<rect x="1040" y="125" width="120" height="90" rx="8" fill="#f4f4f4" stroke="#666" stroke-width="1.6"/>
+<text x="1100.0" y="156.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Robot</text>
+<text x="1100.0" y="174.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">(pendulum</text>
+<text x="1100.0" y="192.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">terbalik)</text>
+<line x1="150" y1="170" x2="187" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="223" y1="170" x2="250" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="236" y="160" text-anchor="middle" font-size="12" fill="#333">e</text>
+<line x1="420" y1="170" x2="450" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="435" y="160" text-anchor="middle" font-size="12" fill="#333">u</text>
+<line x1="650" y1="170" x2="680" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="665" y="160" text-anchor="middle" font-size="12" fill="#333">PWM</text>
+<line x1="840" y1="170" x2="870" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="1020" y1="170" x2="1040" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="870" y="320" width="290" height="80" rx="8" fill="#fdeeee" stroke="#a33" stroke-width="1.6"/>
+<text x="1015.0" y="355.6666666666667" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">IMU MPU6050 (I2C 50 kHz)</text>
+<text x="1015.0" y="373.6666666666667" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">akselerometer + giroskop, 200 Hz</text>
+<rect x="450" y="320" width="280" height="80" rx="8" fill="#fdeeee" stroke="#a33" stroke-width="1.6"/>
+<text x="590.0" y="355.6666666666667" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Filter Kalman</text>
+<text x="590.0" y="373.6666666666667" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">sudut θ dan laju ω (bias giroskop dikoreksi)</text>
+<polyline points="1100,215 1100,320" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1035" y="275" text-anchor="middle" font-size="12" fill="#333">gerakan / kemiringan</text>
+<line x1="870" y1="360" x2="730" y2="360" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="800" y="350" text-anchor="middle" font-size="12" fill="#333">data mentah</text>
+<polyline points="450,360 205,360 205,188" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="330" y="350" text-anchor="middle" font-size="12" fill="#333">sudut θ</text>
+<polyline points="590,320 590,260 335,260 335,215" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="470" y="252" text-anchor="middle" font-size="12" fill="#333">laju sudut ω (suku D)</text>
+<rect x="250" y="50" width="300" height="52" rx="8" fill="#f4f4f4" stroke="#666" stroke-width="1.6"/>
+<text x="400.0" y="71.83333333333333" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Perintah USB / Bluetooth LE</text>
+<text x="400.0" y="88.83333333333333" text-anchor="middle" font-size="11" font-weight="normal" fill="#111">p i d m M O C W · F B L R S · g x z</text>
+<polyline points="250,76 85,76 85,135" fill="none" stroke="#333" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#a)"/>
+<text x="150" y="68" text-anchor="middle" font-size="12" fill="#333">setpoint dan lean</text>
+<polyline points="400,102 400,125" fill="none" stroke="#333" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#a)"/>
+<text x="410" y="118" font-size="12" fill="#333">gain</text>
+<text x="20" y="450" font-size="12" fill="#555">Loop kontrol 200 Hz (5 ms). Tanda: sudut positif = condong ke depan; daya positif = roda berputar ke arah condong.</text>
+</svg>

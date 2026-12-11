@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="Arial, Helvetica, sans-serif">
+<title>Diagram koneksi robot self-balancing</title>
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker>
+<marker id="ag" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#2a7"/></marker>
+</defs>
+<rect width="1100" height="640" fill="#fff"/>
+<text x="550.0" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">Diagram koneksi (wiring) robot self-balancing</text>
+<rect x="430" y="90" width="230" height="250" rx="8" fill="#eef3fb" stroke="#2b4c8c" stroke-width="1.6"/>
+<text x="545.0" y="163.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">ESP32-S3</text>
+<text x="545.0" y="182.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111">DevKitM-1</text>
+<text x="545.0" y="201.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111"></text>
+<text x="545.0" y="220.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111">GPIO4  · GPIO5</text>
+<text x="545.0" y="239.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111">GPIO6  · GPIO7</text>
+<text x="545.0" y="258.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111">GPIO8 (SDA) · GPIO9 (SCL)</text>
+<text x="545.0" y="277.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111">3V3 · 5V · GND</text>
+<rect x="40" y="100" width="220" height="150" rx="8" fill="#fdeeee" stroke="#a33" stroke-width="1.6"/>
+<text x="150.0" y="161.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">MPU6050 (IMU)</text>
+<text x="150.0" y="179.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">VCC · GND · SDA · SCL</text>
+<text x="150.0" y="197.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">alamat I2C 0x68</text>
+<rect x="800" y="100" width="240" height="210" rx="8" fill="#eaf7ee" stroke="#2a7a45" stroke-width="1.6"/>
+<text x="920.0" y="173.66666666666666" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Driver DRV8833</text>
+<text x="920.0" y="191.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">AIN1 · AIN2 (motor kiri)</text>
+<text x="920.0" y="209.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">BIN1 · BIN2 (motor kanan)</text>
+<text x="920.0" y="227.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">VM (daya motor) · GND</text>
+<text x="920.0" y="245.66666666666666" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">AOUT1/2 · BOUT1/2</text>
+<rect x="800" y="400" width="110" height="70" rx="8" fill="#fff6e5" stroke="#b8791a" stroke-width="1.6"/>
+<text x="855.0" y="430.6666666666667" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Motor</text>
+<text x="855.0" y="448.6666666666667" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">KIRI</text>
+<rect x="930" y="400" width="110" height="70" rx="8" fill="#fff6e5" stroke="#b8791a" stroke-width="1.6"/>
+<text x="985.0" y="430.6666666666667" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Motor</text>
+<text x="985.0" y="448.6666666666667" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">KANAN</text>
+<rect x="40" y="440" width="200" height="80" rx="8" fill="#fff6e5" stroke="#b8791a" stroke-width="1.6"/>
+<text x="140.0" y="475.6666666666667" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Baterai 2S</text>
+<text x="140.0" y="493.6666666666667" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">8,4 V (penuh)</text>
+<rect x="300" y="440" width="180" height="80" rx="8" fill="#fff6e5" stroke="#b8791a" stroke-width="1.6"/>
+<text x="390.0" y="475.6666666666667" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Regulator 5 V</text>
+<text x="390.0" y="493.6666666666667" text-anchor="middle" font-size="12" font-weight="normal" fill="#111">(mis. L7805) / USB</text>
+<polyline points="430,215 345,215 345,215 260,215" fill="none" stroke="#a33" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="345" y="206" text-anchor="middle" font-size="12">SDA = GPIO8</text>
+<polyline points="430,245 260,245" fill="none" stroke="#a33" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="345" y="262" text-anchor="middle" font-size="12">SCL = GPIO9</text>
+<polyline points="430,160 260,160" fill="none" stroke="#c60" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="345" y="152" text-anchor="middle" font-size="12" fill="#c60">3V3 → VCC</text>
+<polyline points="430,185 260,185" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="345" y="180" text-anchor="middle" font-size="12">GND</text>
+<polyline points="660,130 800,130" fill="none" stroke="#2b4c8c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="730" y="125" text-anchor="middle" font-size="12">GPIO4 → AIN1</text>
+<polyline points="660,160 800,160" fill="none" stroke="#2b4c8c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="730" y="155" text-anchor="middle" font-size="12">GPIO5 → AIN2</text>
+<polyline points="660,190 800,190" fill="none" stroke="#2b4c8c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="730" y="185" text-anchor="middle" font-size="12">GPIO6 → BIN1</text>
+<polyline points="660,220 800,220" fill="none" stroke="#2b4c8c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="730" y="215" text-anchor="middle" font-size="12">GPIO7 → BIN2</text>
+<polyline points="850,310 850,400" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="880" y="360" text-anchor="middle" font-size="12" fill="#333">AOUT1/2</text>
+<polyline points="990,310 990,400" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1025" y="360" text-anchor="middle" font-size="12" fill="#333">BOUT1/2</text>
+<polyline points="240,480 300,480" fill="none" stroke="#c00" stroke-width="1.8" marker-end="url(#a)"/>
+<polyline points="480,480 545,480 545,340" fill="none" stroke="#c00" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="610" y="440" text-anchor="middle" font-size="12" fill="#333">5 V → pin 5V</text>
+<polyline points="140,440 140,395 920,395 920,310" fill="none" stroke="#c00" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="420" y="388" text-anchor="middle" font-size="12" fill="#333">8,4 V → VM (garis silang bukan sambungan)</text>
+<text x="40" y="560" font-size="13" font-weight="bold" fill="#111">Catatan</text>
+<text x="40" y="582" font-size="12" fill="#333">• GND semua modul harus disatukan (baterai, regulator/USB, ESP32, MPU6050, DRV8833).</text>
+<text x="40" y="600" font-size="12" fill="#333">• Sebaiknya catu motor (baterai → VM) terpisah dari catu ESP32; gabung hanya di GND. Pasang kapasitor 100–470 µF di VM.</text>
+<text x="40" y="618" font-size="12" fill="#333">• DRV8833 maksimum ±10,8 V pada VM. Pin nSLEEP harus HIGH (hubungkan ke 3V3) agar driver aktif.</text>
+<text x="40" y="636" font-size="12" fill="#333">• Diagram koneksi ini disusun dari pin pada kode; periksa dan sesuaikan dengan rangkaian fisik sebelum dipakai sebagai skematik laporan.</text>
+</svg>
